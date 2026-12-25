@@ -1,0 +1,2 @@
+# C++ companion
+This C++11 aggregation core accepts already-normalized UTC durations in seconds. Python remains responsible for JSON input, ISO-8601 parsing/timezone validation, and report serialization. The C++ API validates finite nonnegative durations, known conclusions and nonempty workflow names, tracks outcome totals and per-workflow failure/mean inputs, and detects accumulated floating-point overflow. Empty reports explicitly have no success rate or mean duration. Host-only analytics component; it does not connect to GitHub or access logs.
